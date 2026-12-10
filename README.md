@@ -50,7 +50,7 @@ Add to your `.mcp.json` or global settings:
   "mcpServers": {
     "helm-docs": {
       "command": "docker",
-      "args": ["run", "-i", "--rm", "martoc/mcp-helm-documentation:latest"]
+      "args": ["run", "-i", "--rm", "ghcr.io/martoc/mcp-helm-documentation:latest"]
     }
   }
 }
